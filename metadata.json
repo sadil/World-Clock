@@ -1,0 +1,6 @@
+{
+  "name": "Meridian World Clock",
+  "description": "Dynamic, customizable world clock with responsive layouts, drag-and-drop reordering, timezone planner, and custom typography sizing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
